@@ -18,6 +18,8 @@ CREATE TABLE ADMIN (
     TrangThai BIT DEFAULT 1
 );
 
+--create table 
+
 -- ==============================
 -- 2. BẢNG KHACHHANG
 -- ==============================
@@ -442,3 +444,4 @@ AS
 BEGIN
     RETURN @Gia * (1 - @PhanTramGiam / 100);
 END
+
